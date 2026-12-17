@@ -2,28 +2,30 @@ name: Update Qualifying Prediction
 
 on:
   schedule:
-    - cron: '0 4 7 3 *'    # Australian
-    - cron: '0 6 14 3 *'   # Chinese
-    - cron: '0 5 28 3 *'   # Japanese
-    - cron: '0 20 2 5 *'   # Miami
-    - cron: '0 20 23 5 *'  # Canadian
-    - cron: '0 14 6 6 *'   # Monaco
-    - cron: '0 14 13 6 *'  # Barcelona
-    - cron: '0 14 27 6 *'  # Austrian
-    - cron: '0 15 4 7 *'   # British
-    - cron: '0 14 18 7 *'  # Belgian
-    - cron: '0 14 25 7 *'  # Hungarian
-    - cron: '0 14 22 8 *'  # Dutch
-    - cron: '0 14 5 9 *'   # Italian
-    - cron: '0 14 12 9 *'  # Spanish
-    - cron: '0 12 25 9 *'  # Azerbaijan
-    - cron: '0 13 10 10 *' # Singapore
-    - cron: '0 21 24 10 *' # United States
-    - cron: '0 20 31 10 *' # Mexico City
-    - cron: '0 17 7 11 *'  # São Paulo
-    - cron: '0 3 21 11 *'  # Las Vegas
-    - cron: '0 15 29 11 *' # Qatar
-    - cron: '0 13 5 12 *'  # Abu Dhabi
+    - cron: '0 15 13 3 *'  # Bahrain
+    - cron: '0 16 20 3 *'  # Saudi Arabian
+    - cron: '0 4 3 4 *'    # Australian
+    - cron: '0 5 10 4 *'   # Japanese
+    - cron: '0 7 17 4 *'   # Chinese
+    - cron: '0 19 1 5 *'   # Miami
+    - cron: '0 19 22 5 *'  # Canadian
+    - cron: '0 13 5 6 *'   # Monaco
+    - cron: '0 14 19 6 *'  # Portuguese
+    - cron: '0 14 3 7 *'   # British
+    - cron: '0 13 10 7 *'  # Austrian
+    - cron: '0 13 24 7 *'  # Belgian
+    - cron: '0 13 31 7 *'  # Hungarian
+    - cron: '0 13 4 9 *'   # Italian
+    - cron: '0 13 11 9 *'  # Spanish
+    - cron: '0 11 25 9 *'  # Azerbaijan
+    - cron: '0 12 2 10 *'  # Turkish
+    - cron: '0 12 9 10 *'  # Singapore
+    - cron: '0 20 23 10 *' # United States
+    - cron: '0 20 30 10 *' # Mexico City
+    - cron: '0 17 6 11 *'  # São Paulo
+    - cron: '0 3 20 11 *'  # Las Vegas
+    - cron: '0 17 4 12 *'  # Qatar
+    - cron: '0 13 11 12 *' # Abu Dhabi
   workflow_dispatch:
 
 jobs:
